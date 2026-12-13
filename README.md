@@ -6,6 +6,12 @@ EVCharge evaluates three decisions: expanding residential access, allocating sha
 
 ![Antalya charging study overview with residential coverage and investment sensitivity](docs/overview.png)
 
+## Where the model places upgrades in Antalya
+
+![Antalya maps comparing five selected charging-station upgrades at 3, 5, and 8 km with the max-min plan](docs/antalya-selected-sites.png)
+
+*Stars mark the five charging stations selected for upgrades in each plan. Dark dots show existing sites rated at 150 kW or more, and pale cells show WorldPop population demand. The first three panels optimize for a single service radius. The max-min panel shows a single plan chosen to retain coverage gains across six tested radii. Figure from the Antalya case study.*
+
 ## What the case study found
 
 | Decision | Method | Antalya result |
