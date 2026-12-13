@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this project if you use its models or benchmark results."
+title: "EVCharge: Budgeted EV Charging in Antalya"
+type: software
+authors:
+  - family-names: Kalkan
+    given-names: Yusuf
+repository-code: https://github.com/Yusuf-Kalkan/EVCharge
