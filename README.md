@@ -12,6 +12,12 @@ EVCharge evaluates three decisions: expanding residential access, allocating sha
 
 *Stars mark the five charging stations selected for upgrades in each plan. Dark dots show existing sites rated at 150 kW or more, and pale cells show WorldPop population demand. The first three panels optimize for a single service radius. The max-min panel shows a single plan chosen to retain coverage gains across six tested radii. Figure from the Antalya case study.*
 
+## Where the corridor model selects upgrades
+
+![Intercity routes and six charging sites selected for upgrades at budget index 100](docs/antalya-corridor-map.png)
+
+The expanded MILP evaluates 562 candidate sites and assigns upgrades to six, including three outside Antalya. The map shows all 29 modeled routes (58 travel directions). The inset separates the two selected sites northwest of Antalya. The table lists modeled socket counts after each upgrade. The portfolio uses 98.10 of 100 cost-index units and scores 50.34 out of 100.
+
 ## What the case study found
 
 | Decision | Method | Antalya result |
